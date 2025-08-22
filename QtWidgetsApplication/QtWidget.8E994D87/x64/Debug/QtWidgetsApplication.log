@@ -1,0 +1,5 @@
+﻿   Qt/MSBuild: 3.3.1.1
+   Qt: 6.9.0
+  UserWindow.cpp
+C:\Users\tranc\OneDrive\Documents\GitHub\a8-9-MiriamTranca\QtWidgetsApplication\UserWindow.cpp(5,1): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  QtWidgetsApplication.vcxproj -> C:\Users\tranc\OneDrive\Documents\GitHub\a8-9-MiriamTranca\QtWidgetsApplication\x64\Debug\QtWidgetsApplication.exe
